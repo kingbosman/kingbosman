@@ -1,5 +1,5 @@
 # 💫 Hello there, I'm Robin!
-💻 Software engineer (focus on backend) <br>🧠 2+ years of professional experience with PHP <br>📖 Currently expanding my knowledge with GO
+💻 Software engineer (focus on backend) <br>🧠professional experience with PHP and GO <br>📖 Currently expanding my knowledge with systems programming
 
 
 ## 🌐 Socials:
